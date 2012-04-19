@@ -74,7 +74,7 @@ Each widget plugin folder must contain a widget.ss file and two icons named icon
 The widget.ss file must contain a <code>make-plugin</code> call.
 Its last list of arguments are the definitions of the widget properties.
 
-For more details on these arguments, see [[doc#Widget_Property_Fields|here]].
+For more details on these arguments, see [[User's-Documentation#wiki-Widget_Property_Fields|here]].
 
 ====properties.ss====
 
