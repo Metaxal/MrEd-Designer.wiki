@@ -1,4 +1,4 @@
-''You may also be interested in the [[developer-doc|developer's documentation]].''
+''You may also be interested in the [[Developer's-Documentation|developer's documentation]].''
 
 == User Documentation ==
 
