@@ -51,11 +51,11 @@ Check it if you want the corresponding field identifier to be an optional argume
 For example, suppose you have a button named `my-button' and the callback is checked.
 Generate the .ss file of your project.
 Then call the init function with something like:
-<code>
-(my-project-init
-  #:my-button-callback
-  (lambda (b e) (displayln "Button pressed!")))
-</code>
+
+    (my-project-init
+      #:my-button-callback
+      (lambda (b e) (displayln "Button pressed!")))
+
 Then press the button...
 
 As a special case, when an id check-box is checked, the corresponding identifier is `provide'd by the generated module.
@@ -66,12 +66,11 @@ By default, callbacks are checked, as well as ids for frames and dialogs, so tha
 If you check this (left-)check-box, the class of this widget in the generated code will be a keyword optional argument of the init function.
 This is useful for example if you want a frame that augments `on-close'.
 Check this box, then when calling the generated initialization function, do something like:
-<code>
-(my-project-init
-  #:my-frame-code-gen-class
-  (class my-frame% (super-new)
-    (define/augment (on-close) (displayln "Closing..."))))
-</code>
+
+    (my-project-init
+      #:my-frame-code-gen-class
+      (class my-frame% (super-new)
+        (define/augment (on-close) (displayln "Closing..."))))
 
 ==== show-at-init ====
 
