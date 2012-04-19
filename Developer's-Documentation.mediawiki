@@ -1,3 +1,4 @@
+''You may also be interested in the [[User's Documentation|User's-documentation]].''
 == Developer's Documentation ==
 
 === Project structure ===
