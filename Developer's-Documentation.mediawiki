@@ -95,7 +95,7 @@ The widget plugins only use the properties, and not the property-widgets.
 
 Almost abandoned file. Should be merged with mred-id.rkt?
 
-====default-valuesn.rkt====
+====default-values.rkt====
 
 Contains definitions of useful properties, like fonts, image-labels, etc., that can be used in widget plugins.
 
@@ -152,11 +152,6 @@ Contains also a <code>getter/setter</code> hygienic (? at least it uses <code>wi
 ====help.rkt====
 
 Contains callbacks for the Help menu.
-
-====graph-editor====
-
-This folder contains code by Peter Ivanyi for editing callbacks of the user widgets (buttons, check-boxes, etc.).
-It has not yet been integrated in MrEd Designer 3 but will be soon, hopefully.
 
 ====project-manager.rkt====
 
