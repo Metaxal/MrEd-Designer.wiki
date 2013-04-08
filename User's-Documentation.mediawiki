@@ -49,7 +49,7 @@ For general information about the fields, please refer to [http://docs.racket-la
 On the left of each field, there is a check-box.
 Check it if you want the corresponding field identifier to be an optional argument of the initialization function in the generated code.
 For example, suppose you have a button named `my-button' and the callback is checked.
-Generate the .ss file of your project.
+Generate the .rkt file of your project.
 Then call the init function with something like:
 
     (my-project-init
@@ -126,10 +126,10 @@ This needs a little programming.
 In the "widgets" folder of MrEd Designer, you can see all the default widgets, which are in fact treated as plugins.
 
 To add a plugin, create a new folder, e.g. "my-widget".
-In it, create a "widget.ss" file and an "icon" folder with two images: "16x16.png" and "24x24.png" (images for the widget plugin button in the Toolbox and for the icon in the Hierarchy Panel).
+In it, create a "widget.rkt" file and an "icon" folder with two images: "16x16.png" and "24x24.png" (images for the widget plugin button in the Toolbox and for the icon in the Hierarchy Panel).
 Or just copy an existing plugin, like "check-box".
 
-In "widget.ss" the one form that must be called is <code>make-plugin</code>.
+In "widget.rkt" the one form that must be called is <code>make-plugin</code>.
 
 The first set or arguments describe the plugin.
 The second set are the default widget properties (property fields).
@@ -195,7 +195,7 @@ In addition, more complex property%s can be used (yes, the "prop:" prefix is a b
 :Once prop has returned a value from the user, this value is applied to proc and the result is the real value given to the field. The prop:proc function is very useful to ask to transform the result of other properties into a value that is acceptable by the field.
 
 
-There are predefined compound widgets (defined in "default-values.ss"):
+There are predefined compound widgets (defined in "default-values.rkt"):
 * (<b>font-values</b>): used for the font field
 * (<b>alignment-values</b>): used for the alignment field
 * (<b>label-bitmap-values</b> "something"): a compound widget to ask either for a label or for an image file
