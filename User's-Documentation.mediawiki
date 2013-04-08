@@ -25,7 +25,7 @@ If you have difficulties using MrEd Designer, or for any other comment, you can 
 To start, you can create a project (File/New Project), in which you can add frames, in which you can add buttons, check-boxes, panels, other frames and other containers, etc.
 Just click on the corresponding buttons.
 
-Once you're happy with it, you can generate the PLT Scheme code -- a module -- either directly in the console or saved in a file.
+Once you're happy with it, you can generate the Racket code -- a module -- either directly in the console or saved in a file.
 Once you `require' this module and call the project specific init function, the same frames that you defined should appear.
 
 Several projects can be opened at the same time (useful for copy/paste between different projects).
@@ -43,7 +43,7 @@ IMPORTANT: Don't forget to click "Update Preview" to see the changes (in most ca
 
 In general, it is a good idea to change the 'id' of each widget to give it an informative one.
 
-For general information about the fields, please refer to [http://docs.racket-lang.org/gui/Windowing_Classes.html PLT Scheme documentation].
+For general information about the fields, please refer to [http://docs.racket-lang.org/gui/Windowing_Classes.html Racket GUI documentation].
 
 ==== The left check-box ====
 On the left of each field, there is a check-box.
