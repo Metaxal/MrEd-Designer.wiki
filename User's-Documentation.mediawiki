@@ -6,7 +6,13 @@ MrEd Designer is relatively easy to use.
 Its purpose is to provide a GUI to create GUIs for [http://www.racket-lang.org/ Racket] (ex PLT Scheme).
 
 === Installation ===
-Refer to [https://pkg.racket-lang.org/info/mred-designer PLaneT instructions for installation].
+
+From within DrRacket, select "File/Install a package...".
+
+From the command line, type:
+```
+raco pkg install mred-designer
+```
 
 === Quick Start ===
 
