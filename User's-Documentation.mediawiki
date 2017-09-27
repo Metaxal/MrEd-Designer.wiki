@@ -14,6 +14,16 @@ From the command line, type:
 raco pkg install mred-designer
 ```
 
+Then to run it, type in the interactions window in DrRacket:
+```
+(require mred-designer)
+```
+or from the command line:
+```
+racket -l mred-designer
+```
+
+
 === Quick Start ===
 
 First, select the "project" in the Hierarchy Panel.
