@@ -126,7 +126,7 @@ The second set are the default widget properties (property fields).
 * <b>button-group</b>: the group box in which will appear the plugin button (existing ones are "Containers", "Controls" and "Menu"). Use `#f` if you don't want a button
 * <b>widget-class</b>: the class that will be instantiated to create the widget in the user frame
 * <b>code-gen-class</b>: the widget class used in the generated code (default = `widget-class`)
-* <b>parent-class</b>: the class under which the widget can be instantiated. Except for widgets like frames and menus, in general you can use `container-classes' (default = `#t`, i.e. all class is acceptable as a parent, even no parent)
+* <b>parent-class</b>: the class under which the widget can be instantiated. Except for widgets like frames and menus, in general you can use `container-classes` (default = `#t`, i.e. all class is acceptable as a parent, even no parent)
 * <b>necessary</b>: the set of property fields that are necessary when instantiating such widget. Not used right now (default = `'()`)
 * <b>options</b>: the set of property fields that will be an option by default in the generated code. This can be changed by the user in the Properties Panel (default = `'(callback)`)
 * <b>no-code</b>: the set of property fields that will not be included in the generated code (default = '() but `'id` and `'code-class` are included automatically)
