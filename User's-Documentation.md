@@ -35,11 +35,11 @@ Check it if you want the corresponding field identifier to be an optional argume
 For example, suppose you have a button named `my-button' and the callback is checked.
 Generate the .rkt file of your project.
 Then call the init function with something like:
-
+```racket
     (my-project-init
       #:my-button-callback
       (lambda (b e) (displayln "Button pressed!")))
-
+```
 Then press the button...
 
 As a special case, when an id check-box is checked, the corresponding identifier is `provide`d by the generated module.
@@ -50,11 +50,12 @@ By default, callbacks are checked, as well as ids for frames and dialogs, so tha
 If you check this (left-)check-box, the class of this widget in the generated code will be a keyword optional argument of the init function.
 This is useful for example if you want a frame that augments `on-close`.
 Check this box, then when calling the generated initialization function, do something like:
-
+```racket
     (my-project-init
       #:my-frame-code-gen-class
       (class my-frame% (super-new)
         (define/augment (on-close) (displayln "Closing..."))))
+```
 
 ### show-at-init
 
@@ -122,14 +123,14 @@ The second set are the default widget properties (property fields).
 
 * <b>type</b>: a symbol resembling the name of the "my-widget" folder
 * <b>tooltip</b>: the text that will appear when hovering over the widget plugin button in the Toolbox
-* <b>button-group</b>: the group box in which will appear the plugin button (existing ones are "Containers", "Controls" and "Menu"). Use #f if you don't want a button
+* <b>button-group</b>: the group box in which will appear the plugin button (existing ones are "Containers", "Controls" and "Menu"). Use `#f` if you don't want a button
 * <b>widget-class</b>: the class that will be instantiated to create the widget in the user frame
-* <b>code-gen-class</b>: the widget class used in the generated code (default = widget-class)
-* <b>parent-class</b>: the class under which the widget can be instantiated. Except for widgets like frames and menus, in general you can use `container-classes' (default = #t, i.e. all class is acceptable as a parent, even no parent)
-* <b>necessary</b>: the set of property fields that are necessary when instantiating such widget. Not used right now (default = '())
-* <b>options</b>: the set of property fields that will be an option by default in the generated code. This can be changed by the user in the Properties Panel (default = '(callback))
-* <b>no-code</b>: the set of property fields that will not be included in the generated code (default = '() but 'id and 'code-class are included automatically)
-* <b>hidden</b>: the set of property fields that will be hidden in the Property Panel (but can still be written in the generated code) (default = '())
+* <b>code-gen-class</b>: the widget class used in the generated code (default = `widget-class`)
+* <b>parent-class</b>: the class under which the widget can be instantiated. Except for widgets like frames and menus, in general you can use `container-classes' (default = `#t`, i.e. all class is acceptable as a parent, even no parent)
+* <b>necessary</b>: the set of property fields that are necessary when instantiating such widget. Not used right now (default = `'()`)
+* <b>options</b>: the set of property fields that will be an option by default in the generated code. This can be changed by the user in the Properties Panel (default = `'(callback)`)
+* <b>no-code</b>: the set of property fields that will not be included in the generated code (default = '() but `'id` and `'code-class` are included automatically)
+* <b>hidden</b>: the set of property fields that will be hidden in the Property Panel (but can still be written in the generated code) (default = `'()`)
 
 In some cases, you will need to create one class for the "preview" widget in MrEd Designer, and another one for the "real" widget in the generated code.
 You can use the optional <b>code-gen-class</b> field to specify that "real" class. See the example for the <code>frame</code> widget plugin.
