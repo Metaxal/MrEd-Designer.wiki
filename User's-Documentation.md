@@ -2,8 +2,7 @@ _You may also be interested in the [developer's documentation](Developer's-Docum
 
 # User Documentation
 
-MrEd Designer is relatively easy to use.
-Its purpose is to provide a GUI to create GUIs for [Racket](http://www.racket-lang.org/) (ex PLT Scheme).
+MrEd Designer's purpose is to provide a WYSIWYG interface to create GUI applications for [Racket](http://www.racket-lang.org/) (ex PLT Scheme).
 
 ## Installation
 
