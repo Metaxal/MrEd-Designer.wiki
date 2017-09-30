@@ -100,8 +100,7 @@ By default, it is true for frames, and false for dialogs.
 ### code-requires
 
 When a project is selected, you can see a `code-requires` property.
-This list is the module names that will be added to the `require` form in the project's generated code.
-You can add other requirement, or even suppress the default ones if your are sure you don't need them (e.g., `framework` is needed when using tab-panels. Note that it is not added by default).
+This list is the module names that will be added to the `require` form in the project's generated Racket file.
 
 ### runtime-paths?
 
