@@ -53,7 +53,7 @@ Check this box, then when calling the generated initialization function, do some
 ```racket
     (my-project-init
       #:my-frame-code-gen-class
-      (class my-frame% (super-new)
+      (class frame% (super-new)
         (define/augment (on-close) (displayln "Closing..."))))
 ```
 
